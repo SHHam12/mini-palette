@@ -107,6 +107,7 @@ function applyBrandFilter() {
 $('brands').addEventListener('change', applyBrandFilter);
 
 function render(scheme) {
+  $('mockBanner').hidden = !scheme.mock;
   $('summary').textContent = scheme.summary;
   $('harmony').textContent = scheme.harmony;
   const parts = $('parts');

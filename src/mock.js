@@ -1,5 +1,6 @@
 // Fixed response for building the UI without Bedrock calls (MOCK_BEDROCK=1).
 const SAMPLE = {
+  mock: true,
   summary: 'A warm crimson cloak over cool steel armor, with natural skin and a dusty earth base.',
   harmony: 'complementary (warm red vs. cool blue-grey)',
   parts: [

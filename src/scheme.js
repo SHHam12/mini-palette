@@ -73,6 +73,7 @@ export function parseScheme(text) {
     throw new SchemeError('BAD_OUTPUT', 'Model returned an invalid color scheme');
   }
   return {
+    mock: false,
     summary: String(data.summary ?? ''),
     harmony: String(data.harmony ?? ''),
     parts,

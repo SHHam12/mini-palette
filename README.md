@@ -43,7 +43,7 @@ aws configure          # or any standard AWS credential source
 npm start              # http://localhost:3000
 ```
 
-Try the UI without AWS (fixed sample scheme, no cost):
+Try the UI without AWS (fixed sample scheme labeled "mock mode", no cost):
 
 ```bash
 MOCK_BEDROCK=1 npm start

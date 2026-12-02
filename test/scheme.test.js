@@ -26,12 +26,12 @@ describe('buildPrompt', () => {
 
 describe('parseScheme', () => {
   it('parses plain JSON', () => {
-    expect(parseScheme(JSON.stringify(validScheme))).toEqual(validScheme);
+    expect(parseScheme(JSON.stringify(validScheme))).toEqual({ mock: false, ...validScheme });
   });
 
   it('parses JSON wrapped in a code fence with surrounding prose', () => {
     const text = 'Here you go:\n```json\n' + JSON.stringify(validScheme) + '\n```\nEnjoy!';
-    expect(parseScheme(text)).toEqual(validScheme);
+    expect(parseScheme(text)).toEqual({ mock: false, ...validScheme });
   });
 
   it('throws NO_MINIATURE when the model reports no figure', () => {
@@ -72,11 +72,18 @@ describe('generateScheme', () => {
       notes: '',
     });
 
-    expect(result).toEqual(validScheme);
+    expect(result).toEqual({ mock: false, ...validScheme });
     const input = send.mock.calls[0][0].input;
     expect(input.modelId).toBe('test-model');
     const content = input.messages[0].content;
     expect(content[0].image).toEqual({ format: 'jpeg', source: { bytes: imageBytes } });
     expect(content[1].text).toMatch(/heroic/i);
+  });
+});
+
+describe('mockScheme', () => {
+  it('is flagged as mock so the UI can label it', async () => {
+    const { mockScheme } = await import('../src/mock.js');
+    expect((await mockScheme()).mock).toBe(true);
   });
 });
