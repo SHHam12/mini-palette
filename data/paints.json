@@ -1,0 +1,5891 @@
+{
+ "source": "https://github.com/Arcturus5404/miniature-paints (MIT License, Copyright (c) 2022 Rick Fleuren)",
+ "note": "Hex values are on-screen approximations of real paint colors.",
+ "paints": [
+  {
+   "brand": "Citadel",
+   "name": "Abaddon Black",
+   "line": "Base",
+   "hex": "#000000"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Administratum Grey",
+   "line": "Layer",
+   "hex": "#989C94"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Ahriman Blue",
+   "line": "Layer",
+   "hex": "#00708A"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Alaitoc Blue",
+   "line": "Layer",
+   "hex": "#2F4F85"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Altdorf Guard Blue",
+   "line": "Layer",
+   "hex": "#2D4696"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Averland Sunset",
+   "line": "Base",
+   "hex": "#FBB81C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Baharroth Blue",
+   "line": "Layer",
+   "hex": "#54BDCA"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Balor Brown",
+   "line": "Layer",
+   "hex": "#875408"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Baneblade Brown",
+   "line": "Layer",
+   "hex": "#8F7C68"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Barak-Nar Burgundy",
+   "line": "Base",
+   "hex": "#451636"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Bestigor Flesh",
+   "line": "Layer",
+   "hex": "#D08951"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Bloodreaver Flesh",
+   "line": "Layer",
+   "hex": "#6A4848"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Blue Horror",
+   "line": "Layer",
+   "hex": "#9EB5CE"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Bugman Glow",
+   "line": "Base",
+   "hex": "#804C43"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Cadian Fleshtone",
+   "line": "Layer",
+   "hex": "#C47652"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Caledor Sky",
+   "line": "Base",
+   "hex": "#366699"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Calgar Blue",
+   "line": "Layer",
+   "hex": "#2A497F"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Caliban Green",
+   "line": "Base",
+   "hex": "#003D15"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Castellan Green",
+   "line": "Base",
+   "hex": "#264715"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Catachan Fleshtone",
+   "line": "Base",
+   "hex": "#442B25"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Celestra Grey",
+   "line": "Base",
+   "hex": "#8BA3A3"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Corax White",
+   "line": "Base",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Corvus Black",
+   "line": "Base",
+   "hex": "#171314"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Daemonette Hide",
+   "line": "Base",
+   "hex": "#655F81"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Dark Reaper",
+   "line": "Layer",
+   "hex": "#354D4C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Dawnstone",
+   "line": "Layer",
+   "hex": "#697068"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Death Guard Green",
+   "line": "Base",
+   "hex": "#6D774D"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Death Korps Drab",
+   "line": "Base",
+   "hex": "#3D4539"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Deathclaw Brown",
+   "line": "Layer",
+   "hex": "#AF634F"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Deathworld Forest",
+   "line": "Base",
+   "hex": "#556229"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Dechala Lilac",
+   "line": "Layer",
+   "hex": "#B598C9"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Deepkin Flesh",
+   "line": "Layer",
+   "hex": "#A9B79F"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Doombull Brown",
+   "line": "Layer",
+   "hex": "#570003"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Dorn Yellow",
+   "line": "Layer",
+   "hex": "#FFF55A"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Dryad Bark",
+   "line": "Base",
+   "hex": "#2B2A24"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Elysian Green",
+   "line": "Layer",
+   "hex": "#6B8C37"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Emperor Children",
+   "line": "Layer",
+   "hex": "#B74073"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Eshin Grey",
+   "line": "Layer",
+   "hex": "#484B4E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Evil Sunz Scarlet",
+   "line": "Layer",
+   "hex": "#C01411"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Fenrisian Grey",
+   "line": "Layer",
+   "hex": "#6D94B3"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Fire Dragon Bright",
+   "line": "Layer",
+   "hex": "#F4874E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Flash Gitz Yellow",
+   "line": "Layer",
+   "hex": "#FFF300"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Flayed One Flesh",
+   "line": "Layer",
+   "hex": "#EEC483"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Gal Vorbak Red",
+   "line": "Base",
+   "hex": "#4B213C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Gauss Blaster Green",
+   "line": "Layer",
+   "hex": "#7FC1A5"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Genestealer Purple",
+   "line": "Layer",
+   "hex": "#7658A5"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Gorthor Brown",
+   "line": "Layer",
+   "hex": "#5F463F"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Grey Seer",
+   "line": "Base",
+   "hex": "#A2A5A7"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Hobgrot Hide",
+   "line": "Base",
+   "hex": "#9C823B"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Hoeth Blue",
+   "line": "Layer",
+   "hex": "#4C78AF"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Incubi Darkness",
+   "line": "Base",
+   "hex": "#082E32"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Ionrach Skin",
+   "line": "Base",
+   "hex": "#97A384"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Jokaero Orange",
+   "line": "Base",
+   "hex": "#ED3814"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Kabalite Green",
+   "line": "Layer",
+   "hex": "#008962"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Kakophoni Purple",
+   "line": "Layer",
+   "hex": "#8869AE"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Kantor Blue",
+   "line": "Base",
+   "hex": "#02134E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Karak Stone",
+   "line": "Layer",
+   "hex": "#B7945C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Khorne Red",
+   "line": "Base",
+   "hex": "#650001"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Kislev Flesh",
+   "line": "Layer",
+   "hex": "#D1A570"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Knight-Questor Flesh",
+   "line": "Layer",
+   "hex": "#996563"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Krieg Khaki",
+   "line": "Layer",
+   "hex": "#BCBB7E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Loren Forest",
+   "line": "Layer",
+   "hex": "#486C25"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Lothern Blue",
+   "line": "Layer",
+   "hex": "#2C9BCC"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Lugganath Orange",
+   "line": "Layer",
+   "hex": "#F69B82"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Lupercal Green",
+   "line": "Base",
+   "hex": "#002C2B"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Macragge Blue",
+   "line": "Base",
+   "hex": "#0F3D7C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Mechanicus Standard Grey",
+   "line": "Base",
+   "hex": "#39484A"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Mephiston Red",
+   "line": "Base",
+   "hex": "#960C09"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Moot Green",
+   "line": "Layer",
+   "hex": "#3DAF44"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Morghast Bone",
+   "line": "Base",
+   "hex": "#C0A973"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Mournfang Brown",
+   "line": "Base",
+   "hex": "#490F06"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Naggaroth Night",
+   "line": "Base",
+   "hex": "#3B2B50"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Night Lords Blue",
+   "line": "Base",
+   "hex": "#002B5C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Nocturne Green",
+   "line": "Base",
+   "hex": "#162A29"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Nurgling Green",
+   "line": "Layer",
+   "hex": "#7E975E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Ogryn Camo",
+   "line": "Layer",
+   "hex": "#96A648"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Orruk Flesh",
+   "line": "Base",
+   "hex": "#97C17E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Pallid Wych Flesh",
+   "line": "Layer",
+   "hex": "#CACCBB"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Phalanx Yellow",
+   "line": "Layer",
+   "hex": "#FFE200"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Phoenician Purple",
+   "line": "Base",
+   "hex": "#440052"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Pink Horror",
+   "line": "Layer",
+   "hex": "#8E2757"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Rakarth Flesh",
+   "line": "Base",
+   "hex": "#9C998D"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Ratskin Flesh",
+   "line": "Base",
+   "hex": "#A86648"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Rhinox Hide",
+   "line": "Base",
+   "hex": "#462F30"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Russ Grey",
+   "line": "Layer",
+   "hex": "#507085"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Screamer Pink",
+   "line": "Base",
+   "hex": "#7A0E44"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Screaming Bell",
+   "line": "Base",
+   "hex": "#D18A5E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Screaming Skull",
+   "line": "Layer",
+   "hex": "#B9C099"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Skarsnik Green",
+   "line": "Layer",
+   "hex": "#588F6B"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Skavenblight Dinge",
+   "line": "Layer",
+   "hex": "#45413B"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Skrag Brown",
+   "line": "Layer",
+   "hex": "#8B4806"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Slaanesh Grey",
+   "line": "Layer",
+   "hex": "#8B8893"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Sons of Horus Green",
+   "line": "Layer",
+   "hex": "#00545E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Sotek Green",
+   "line": "Layer",
+   "hex": "#0B6371"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Squig Orange",
+   "line": "Layer",
+   "hex": "#A74D42"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Steel Legion Drab",
+   "line": "Base",
+   "hex": "#584E2D"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Stegadon Scale Green",
+   "line": "Base",
+   "hex": "#06455D"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Stormvermin Fur",
+   "line": "Layer",
+   "hex": "#6D655F"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Straken Green",
+   "line": "Layer",
+   "hex": "#597F1C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Sybarite Green",
+   "line": "Layer",
+   "hex": "#17A166"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Tallarn Sand",
+   "line": "Layer",
+   "hex": "#A07409"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Tau Light Ochre",
+   "line": "Layer",
+   "hex": "#BC6B10"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Teclis Blue",
+   "line": "Layer",
+   "hex": "#3877BF"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Temple Guard Blue",
+   "line": "Layer",
+   "hex": "#239489"
+  },
+  {
+   "brand": "Citadel",
+   "name": "The Fang",
+   "line": "Base",
+   "hex": "#405B71"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Thondia Brown",
+   "line": "Base",
+   "hex": "#4F322C"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Thousand Sons Blue",
+   "line": "Base",
+   "hex": "#00506F"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Thunderhawk Blue",
+   "line": "Layer",
+   "hex": "#396A70"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Troll Slayer Orange",
+   "line": "Layer",
+   "hex": "#F16C23"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Tuskgor Fur",
+   "line": "Layer",
+   "hex": "#863231"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Ulthuan Grey",
+   "line": "Layer",
+   "hex": "#C4DDD5"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Ungor Flesh",
+   "line": "Layer",
+   "hex": "#D1A560"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Ushabti Bone",
+   "line": "Layer",
+   "hex": "#ABA173"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Vulkan Green",
+   "line": "Layer",
+   "hex": "#223C2E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Waaagh! Flesh",
+   "line": "Base",
+   "hex": "#0B3B36"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Warboss Green",
+   "line": "Layer",
+   "hex": "#317E57"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Warpfiend Grey",
+   "line": "Layer",
+   "hex": "#66656E"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Warpstone Glow",
+   "line": "Layer",
+   "hex": "#0F702A"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Wazdakka Red",
+   "line": "Layer",
+   "hex": "#880804"
+  },
+  {
+   "brand": "Citadel",
+   "name": "White Scar",
+   "line": "Layer",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Wild Rider Red",
+   "line": "Layer",
+   "hex": "#E82E1B"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Word Bearers Red",
+   "line": "Layer",
+   "hex": "#620104"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Wraithbone",
+   "line": "Base",
+   "hex": "#DBD1B2"
+  },
+  {
+   "brand": "Citadel",
+   "name": "XV-88",
+   "line": "Base",
+   "hex": "#6C4811"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Xereus Purple",
+   "line": "Layer",
+   "hex": "#47125A"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Yriel Yellow",
+   "line": "Layer",
+   "hex": "#FFD900"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Zamesi Desert",
+   "line": "Layer",
+   "hex": "#D89D1B"
+  },
+  {
+   "brand": "Citadel",
+   "name": "Zandri Dust",
+   "line": "Base",
+   "hex": "#988E56"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Abyssal Turquoise",
+   "line": "Game Color",
+   "code": "72.120",
+   "hex": "#1B3E54"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Afrikakorps Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.336",
+   "hex": "#6E705B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Afrikakorps Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.340",
+   "hex": "#A99D75"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Alien Purple",
+   "line": "Game Color",
+   "code": "72.076",
+   "hex": "#7161A8"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Amaranth Red",
+   "line": "Model Color",
+   "code": "70.829",
+   "hex": "#D14E30"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Andrea Blue",
+   "line": "Model Color",
+   "code": "70.841",
+   "hex": "#0270AF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Angel Green",
+   "line": "Game Color",
+   "code": "72.123",
+   "hex": "#324D2C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Aquamarine",
+   "line": "Game Color",
+   "code": "72.119",
+   "hex": "#007C74"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Arctic White",
+   "line": "Game Color",
+   "code": "72.002",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Athena Skin",
+   "line": "Game Color",
+   "code": "72.107",
+   "hex": "#C85B54"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Azure",
+   "line": "Model Color",
+   "code": "70.902",
+   "hex": "#5B6B9E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "BC Dark Brown",
+   "line": "Model Color",
+   "code": "70.768",
+   "hex": "#76563D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Barbarian Skin",
+   "line": "Game Color",
+   "code": "72.071",
+   "hex": "#926641"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Basalt Grey",
+   "line": "Model Color",
+   "code": "70.869",
+   "hex": "#5C5A5D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Basic Skin Tone",
+   "line": "Model Color",
+   "code": "70.815",
+   "hex": "#E9AC8D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Beasty Brown",
+   "line": "Game Color",
+   "code": "72.043",
+   "hex": "#7F5525"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Beige",
+   "line": "Model Color",
+   "code": "70.917",
+   "hex": "#DFBE6F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Beige Brown",
+   "line": "Model Color",
+   "code": "70.875",
+   "hex": "#816041"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Beige Red",
+   "line": "Model Color",
+   "code": "70.804",
+   "hex": "#B06E4B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Bile Green",
+   "line": "Game Color",
+   "code": "72.122",
+   "hex": "#D5D900"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black",
+   "line": "Game Color",
+   "code": "72.051",
+   "hex": "#000000"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black",
+   "line": "Mecha Color",
+   "code": "70.642",
+   "hex": "#010101"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black",
+   "line": "Game Color",
+   "code": "72.094",
+   "hex": "#000000"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black",
+   "line": "Model Color",
+   "code": "70.950",
+   "hex": "#231D1D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black Glaze",
+   "line": "Model Color",
+   "code": "70.855",
+   "hex": "#383838"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black Green",
+   "line": "Model Color",
+   "code": "70.980",
+   "hex": "#2A342B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black Green",
+   "line": "Game Color",
+   "code": "72.090",
+   "hex": "#3D634A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black Grey",
+   "line": "Model Color",
+   "code": "70.862",
+   "hex": "#302722"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black Red",
+   "line": "Model Color",
+   "code": "70.859",
+   "hex": "#552F2C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black Violet",
+   "line": "Model Color",
+   "code": "70.751",
+   "hex": "#392A31"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Black Wash",
+   "line": "Mecha Color",
+   "code": "69.518",
+   "hex": "#010101"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Bloody Red",
+   "line": "Game Color",
+   "code": "72.010",
+   "hex": "#D41C1C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue",
+   "line": "Game Color",
+   "code": "72.088",
+   "hex": "#00528E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue",
+   "line": "Mecha Color",
+   "code": "69.019",
+   "hex": "#44689C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue",
+   "line": "Model Color",
+   "code": "70.925",
+   "hex": "#372C4C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue Fluorescent",
+   "line": "Model Color",
+   "code": "70.736",
+   "hex": "#0370B1"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue Green",
+   "line": "Model Color",
+   "code": "70.808",
+   "hex": "#007A89"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue Grey",
+   "line": "Mecha Color",
+   "code": "69.015",
+   "hex": "#6A8795"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue Grey Pale",
+   "line": "Model Color",
+   "code": "70.905",
+   "hex": "#808686"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Blue Violet",
+   "line": "Model Color",
+   "code": "70.811",
+   "hex": "#59467E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Bone White",
+   "line": "Game Color",
+   "code": "72.034",
+   "hex": "#BEA374"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Bright Orange",
+   "line": "Model Color",
+   "code": "70.851",
+   "hex": "#E05921"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "British Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.317",
+   "hex": "#756D56"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "British Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.321",
+   "hex": "#EAC284"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Bronze Brown",
+   "line": "Game Color",
+   "code": "72.036",
+   "hex": "#B16921"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Bronze Green",
+   "line": "Model Color",
+   "code": "70.897",
+   "hex": "#313A29"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Brown",
+   "line": "Mecha Color",
+   "code": "69.034",
+   "hex": "#7B674E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Brown",
+   "line": "Game Color",
+   "code": "72.092",
+   "hex": "#9A632A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Brown Engine Soot (Matt)",
+   "line": "Mecha Color",
+   "code": "69.818",
+   "hex": "#5F351F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Brown Glaze",
+   "line": "Model Color",
+   "code": "70.854",
+   "hex": "#4E403D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Brown Rose",
+   "line": "Model Color",
+   "code": "70.803",
+   "hex": "#9C6560"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Brown Sand",
+   "line": "Model Color",
+   "code": "70.876",
+   "hex": "#906145"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Buff",
+   "line": "Model Color",
+   "code": "70.976",
+   "hex": "#D7AF4D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Burnt Red",
+   "line": "Model Color",
+   "code": "70.814",
+   "hex": "#763C3A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Burnt Umber",
+   "line": "Model Color",
+   "code": "70.941",
+   "hex": "#513B2E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Camouflage Black Brown",
+   "line": "Model Color",
+   "code": "70.822",
+   "hex": "#403436"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Camouflage Black Green",
+   "line": "Model Color",
+   "code": "70.741",
+   "hex": "#313129"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Camouflage Dark Green",
+   "line": "Model Color",
+   "code": "70.979",
+   "hex": "#263025"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Camouflage Green",
+   "line": "Game Color",
+   "code": "72.031",
+   "hex": "#8B7732"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Camouflage Middle Brown",
+   "line": "Model Color",
+   "code": "70.740",
+   "hex": "#513E20"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Camouflage Olive Green",
+   "line": "Model Color",
+   "code": "70.894",
+   "hex": "#3C3D2F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Canvas",
+   "line": "Panzer Aces",
+   "code": "70.314",
+   "hex": "#6E6554"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Canvas",
+   "line": "Model Color",
+   "code": "70.763",
+   "hex": "#4D3E1F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Carmine Red",
+   "line": "Model Color",
+   "code": "70.908",
+   "hex": "#97211F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Cavalry Brown",
+   "line": "Model Color",
+   "code": "70.982",
+   "hex": "#84443A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Cayman Green",
+   "line": "Game Color",
+   "code": "72.067",
+   "hex": "#59542A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Chainmail",
+   "line": "Game Color",
+   "code": "72.053",
+   "hex": "#E4E5E9"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Charcoal",
+   "line": "Game Color",
+   "code": "72.155",
+   "hex": "#363638"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Charred Brown",
+   "line": "Game Color",
+   "code": "72.045",
+   "hex": "#422A26"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Chestnut Brown",
+   "line": "Model Color",
+   "code": "70.746",
+   "hex": "#603F36"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Chipping Brown",
+   "line": "Mecha Color",
+   "code": "69.035",
+   "hex": "#484242"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Chocolate Brown",
+   "line": "Model Color",
+   "code": "70.872",
+   "hex": "#58443D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Clear Orange",
+   "line": "Model Color",
+   "code": "70.956",
+   "hex": "#CC4527"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Cold White",
+   "line": "Model Color",
+   "code": "70.919",
+   "hex": "#F6F6F8"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Continental Blue",
+   "line": "Model Color",
+   "code": "70.754",
+   "hex": "#25242A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Cork Brown",
+   "line": "Model Color",
+   "code": "70.843",
+   "hex": "#A16F4E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Cream White",
+   "line": "Model Color",
+   "code": "70.766",
+   "hex": "#E3D1C3"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Blue",
+   "line": "Game Color",
+   "code": "72.017",
+   "hex": "#464775"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Blue",
+   "line": "Mecha Color",
+   "code": "69.021",
+   "hex": "#405B78"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Blue",
+   "line": "Model Color",
+   "code": "70.930",
+   "hex": "#273461"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Blue Grey",
+   "line": "Model Color",
+   "code": "70.904",
+   "hex": "#6D8589"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Blue Grey",
+   "line": "Model Color",
+   "code": "70.867",
+   "hex": "#424345"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Flesh",
+   "line": "Model Color",
+   "code": "70.927",
+   "hex": "#D3933B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Fleshtone",
+   "line": "Game Color",
+   "code": "72.044",
+   "hex": "#603429"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Green",
+   "line": "Game Color",
+   "code": "72.028",
+   "hex": "#1F3727"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Green",
+   "line": "Mecha Color",
+   "code": "69.030",
+   "hex": "#525345"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Grey",
+   "line": "Model Color",
+   "code": "70.994",
+   "hex": "#312F32"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Grey Green",
+   "line": "Mecha Color",
+   "code": "69.041",
+   "hex": "#505251"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Mud",
+   "line": "Panzer Aces",
+   "code": "70.316",
+   "hex": "#685F4E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Prussian Blue",
+   "line": "Model Color",
+   "code": "70.899",
+   "hex": "#372741"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Purple",
+   "line": "Model Color",
+   "code": "70.749",
+   "hex": "#452733"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Red",
+   "line": "Model Color",
+   "code": "70.946",
+   "hex": "#692F24"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Red",
+   "line": "Mecha Color",
+   "code": "69.011",
+   "hex": "#93262C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Rose",
+   "line": "Model Color",
+   "code": "70.745",
+   "hex": "#805252"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Rubber",
+   "line": "Panzer Aces",
+   "code": "70.306",
+   "hex": "#505153"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Rust",
+   "line": "Model Color",
+   "code": "70.771",
+   "hex": "#3B2625"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Rust",
+   "line": "Panzer Aces",
+   "code": "70.302",
+   "hex": "#4F4442"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Rust Wash",
+   "line": "Mecha Color",
+   "code": "69.507",
+   "hex": "#E05B10"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Sand",
+   "line": "Model Color",
+   "code": "70.847",
+   "hex": "#CBA868"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Sea Blue",
+   "line": "Model Color",
+   "code": "70.898",
+   "hex": "#262C38"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Sea Green",
+   "line": "Model Color",
+   "code": "70.868",
+   "hex": "#4B4545"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Sea Grey",
+   "line": "Model Color",
+   "code": "70.991",
+   "hex": "#6C6B69"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Turquoise",
+   "line": "Game Color",
+   "code": "72.084",
+   "hex": "#01708B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Vermilion",
+   "line": "Model Color",
+   "code": "70.947",
+   "hex": "#B52A27"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dark Yellow",
+   "line": "Model Color",
+   "code": "70.978",
+   "hex": "#90873A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dead Flesh",
+   "line": "Game Color",
+   "code": "72.035",
+   "hex": "#C3AA4D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dead White",
+   "line": "Game Color",
+   "code": "72.001",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Deck Tan",
+   "line": "Model Color",
+   "code": "70.986",
+   "hex": "#ABA390"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Deep Blue",
+   "line": "Mecha Color",
+   "code": "69.018",
+   "hex": "#0C97C2"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Deep Green",
+   "line": "Model Color",
+   "code": "70.970",
+   "hex": "#1B4B33"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Deep Green",
+   "line": "Mecha Color",
+   "code": "69.029",
+   "hex": "#70793A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Deep Magenta",
+   "line": "Game Color",
+   "code": "72.113",
+   "hex": "#622640"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Deep Sky Blue",
+   "line": "Model Color",
+   "code": "70.844",
+   "hex": "#4D95C5"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Deep Yellow",
+   "line": "Model Color",
+   "code": "70.915",
+   "hex": "#F1C701"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Desert Brown",
+   "line": "Model Color",
+   "code": "70.767",
+   "hex": "#AB8556"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Desert Dust Wash",
+   "line": "Mecha Color",
+   "code": "69.522",
+   "hex": "#D8BB81"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Desert Yellow",
+   "line": "Model Color",
+   "code": "70.977",
+   "hex": "#B6854A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Desert Yellow",
+   "line": "Game Color",
+   "code": "72.063",
+   "hex": "#996732"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dirty Grey",
+   "line": "Game Color",
+   "code": "72.145",
+   "hex": "#675F30"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dried Blood",
+   "line": "Game Color",
+   "code": "72.133",
+   "hex": "#622A1D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dry Rust",
+   "line": "Game Color",
+   "code": "72.136",
+   "hex": "#5E332D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Dwarf Skin",
+   "line": "Game Color",
+   "code": "72.041",
+   "hex": "#D99169"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Earth",
+   "line": "Game Color",
+   "code": "72.062",
+   "hex": "#775730"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Electric Blue",
+   "line": "Mecha Color",
+   "code": "69.020",
+   "hex": "#0370B1"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Electric Blue",
+   "line": "Game Color",
+   "code": "72.023",
+   "hex": "#4399B2"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Elf Skin Tone",
+   "line": "Game Color",
+   "code": "72.004",
+   "hex": "#CA8854"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Elfic Blue",
+   "line": "Game Color",
+   "code": "72.117",
+   "hex": "#50617D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Elfic Flesh",
+   "line": "Game Color",
+   "code": "72.098",
+   "hex": "#EAD7B9"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Emerald",
+   "line": "Model Color",
+   "code": "70.838",
+   "hex": "#00624B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "English Uniform",
+   "line": "Model Color",
+   "code": "70.921",
+   "hex": "#6F532B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Evil Red",
+   "line": "Game Color",
+   "code": "72.112",
+   "hex": "#461E26"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Extra Dark Green",
+   "line": "Model Color",
+   "code": "70.896",
+   "hex": "#282A14"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fern Green",
+   "line": "Model Color",
+   "code": "70.833",
+   "hex": "#475436"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Field Blue",
+   "line": "Model Color",
+   "code": "70.964",
+   "hex": "#4D5256"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Filthy Brown",
+   "line": "Game Color",
+   "code": "72.037",
+   "hex": "#E99300"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flat Blue",
+   "line": "Model Color",
+   "code": "70.962",
+   "hex": "#3F4873"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flat Brown",
+   "line": "Model Color",
+   "code": "70.984",
+   "hex": "#703F38"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flat Earth",
+   "line": "Model Color",
+   "code": "70.983",
+   "hex": "#69442A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flat Flesh",
+   "line": "Model Color",
+   "code": "70.955",
+   "hex": "#E09959"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flat Green",
+   "line": "Model Color",
+   "code": "70.968",
+   "hex": "#374B2F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flat Red",
+   "line": "Model Color",
+   "code": "70.957",
+   "hex": "#A12B29"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flat Yellow",
+   "line": "Model Color",
+   "code": "70.953",
+   "hex": "#F6BA36"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flesh Base",
+   "line": "Panzer Aces",
+   "code": "70.341",
+   "hex": "#A4531E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flesh Highlights",
+   "line": "Panzer Aces",
+   "code": "70.342",
+   "hex": "#FCD2A8"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Flesh Shadows",
+   "line": "Panzer Aces",
+   "code": "70.343",
+   "hex": "#551305"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Blue",
+   "line": "Game Color",
+   "code": "72.160",
+   "hex": "#0082CD"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Cold Green",
+   "line": "Game Color",
+   "code": "72.161",
+   "hex": "#007074"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Green",
+   "line": "Game Color",
+   "code": "72.104",
+   "hex": "#74B72C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Magenta",
+   "line": "Game Color",
+   "code": "72.158",
+   "hex": "#E8348D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Orange",
+   "line": "Game Color",
+   "code": "72.156",
+   "hex": "#E84E10"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Red",
+   "line": "Game Color",
+   "code": "72.157",
+   "hex": "#DD2F52"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Violet",
+   "line": "Game Color",
+   "code": "72.159",
+   "hex": "#6F257A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fluorescent Yellow",
+   "line": "Game Color",
+   "code": "72.103",
+   "hex": "#F0E639"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Foul Green",
+   "line": "Game Color",
+   "code": "72.025",
+   "hex": "#00A27D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "French Mirage Blue",
+   "line": "Model Color",
+   "code": "70.900",
+   "hex": "#5F6772"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "French Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.320",
+   "hex": "#756D56"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "French Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.324",
+   "hex": "#897C73"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fresh Blood",
+   "line": "Game Color",
+   "code": "72.132",
+   "hex": "#7E2B19"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Fuel Stains (Gloss)",
+   "line": "Mecha Color",
+   "code": "69.814",
+   "hex": "#A06217"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Beige WWII",
+   "line": "Model Color",
+   "code": "70.821",
+   "hex": "#796950"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Fieldgrey WWII",
+   "line": "Model Color",
+   "code": "70.830",
+   "hex": "#58523C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Green Tail Light",
+   "line": "Panzer Aces",
+   "code": "70.308",
+   "hex": "#3D5347"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Grey",
+   "line": "Model Color",
+   "code": "70.995",
+   "hex": "#2E2E2C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Orange",
+   "line": "Model Color",
+   "code": "70.805",
+   "hex": "#BA6254"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Red Tail Light",
+   "line": "Panzer Aces",
+   "code": "70.307",
+   "hex": "#503428"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Tank Crew",
+   "line": "Model Color",
+   "code": "70.759",
+   "hex": "#544A3E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.333",
+   "hex": "#434949"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.337",
+   "hex": "#3C2618"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Tank Crew Highlights I",
+   "line": "Panzer Aces",
+   "code": "70.338",
+   "hex": "#5B7572"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Tank Crew Highlights II",
+   "line": "Panzer Aces",
+   "code": "70.339",
+   "hex": "#94795E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Tank Crew I",
+   "line": "Panzer Aces",
+   "code": "70.334",
+   "hex": "#013E2C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Tank Crew II",
+   "line": "Panzer Aces",
+   "code": "70.335",
+   "hex": "#473C26"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Uniform",
+   "line": "Model Color",
+   "code": "70.920",
+   "hex": "#434D42"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German White Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.344",
+   "hex": "#E0DFDB"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "German Yellow",
+   "line": "Model Color",
+   "code": "70.806",
+   "hex": "#CEB65E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ghost Green",
+   "line": "Game Color",
+   "code": "72.121",
+   "hex": "#83C192"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ghost Grey",
+   "line": "Game Color",
+   "code": "72.046",
+   "hex": "#C2CBD4"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Glacier Blue",
+   "line": "Game Color",
+   "code": "72.095",
+   "hex": "#CDD9F1"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Gloss White",
+   "line": "Model Color",
+   "code": "70.842",
+   "hex": "#F5F3F4"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Glossy Black",
+   "line": "Model Color",
+   "code": "70.861",
+   "hex": "#241E1E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Goblin Green",
+   "line": "Game Color",
+   "code": "72.030",
+   "hex": "#576033"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Gold Brown",
+   "line": "Model Color",
+   "code": "70.877",
+   "hex": "#BF873C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Gold Yellow",
+   "line": "Game Color",
+   "code": "72.007",
+   "hex": "#D67419"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Golden Olive",
+   "line": "Model Color",
+   "code": "70.857",
+   "hex": "#808145"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Golden Yellow",
+   "line": "Model Color",
+   "code": "70.948",
+   "hex": "#F8A734"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Gorgon Brown",
+   "line": "Game Color",
+   "code": "72.124",
+   "hex": "#5A2E23"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Gory Red",
+   "line": "Game Color",
+   "code": "72.011",
+   "hex": "#7D1F1F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green",
+   "line": "Mecha Color",
+   "code": "69.026",
+   "hex": "#A4A792"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green",
+   "line": "Game Color",
+   "code": "72.089",
+   "hex": "#007133"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Blue",
+   "line": "Mecha Color",
+   "code": "69.027",
+   "hex": "#8A9F80"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Brown",
+   "line": "Model Color",
+   "code": "70.879",
+   "hex": "#816D32"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Fluorescent",
+   "line": "Mecha Color",
+   "code": "69.057",
+   "hex": "#A8C958"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Fluorescent",
+   "line": "Model Color",
+   "code": "70.737",
+   "hex": "#A8C958"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Grey",
+   "line": "Model Color",
+   "code": "70.971",
+   "hex": "#B5B6AE"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Grey",
+   "line": "Model Color",
+   "code": "70.886",
+   "hex": "#65624F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Ochre",
+   "line": "Model Color",
+   "code": "70.914",
+   "hex": "#A17F35"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Sky",
+   "line": "Model Color",
+   "code": "70.974",
+   "hex": "#7A9165"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Green Yellow",
+   "line": "Model Color",
+   "code": "70.881",
+   "hex": "#6E653C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey",
+   "line": "Mecha Color",
+   "code": "69.037",
+   "hex": "#8A97A0"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey",
+   "line": "Mecha Color",
+   "code": "70.641",
+   "hex": "#C5C6C8"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey Blue",
+   "line": "Model Color",
+   "code": "70.943",
+   "hex": "#596D85"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey Brown",
+   "line": "Model Color",
+   "code": "70.762",
+   "hex": "#5B4923"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey Green",
+   "line": "Model Color",
+   "code": "70.866",
+   "hex": "#41403E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey Green",
+   "line": "Mecha Color",
+   "code": "69.014",
+   "hex": "#6D8589"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey Sand",
+   "line": "Mecha Color",
+   "code": "69.031",
+   "hex": "#BA9F72"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grey Z",
+   "line": "Mecha Color",
+   "code": "69.039",
+   "hex": "#7A7B7D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Grunge Brown",
+   "line": "Game Color",
+   "code": "72.115",
+   "hex": "#864326"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Gunship Green",
+   "line": "Model Color",
+   "code": "70.895",
+   "hex": "#4C5840"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Black Green",
+   "line": "Game Color",
+   "code": "72.147",
+   "hex": "#3E4943"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Blue",
+   "line": "Game Color",
+   "code": "72.143",
+   "hex": "#405B78"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Bluegrey",
+   "line": "Game Color",
+   "code": "72.144",
+   "hex": "#CBCAC8"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Brown",
+   "line": "Game Color",
+   "code": "72.153",
+   "hex": "#7B674E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Gold Brown",
+   "line": "Game Color",
+   "code": "72.151",
+   "hex": "#B68644"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Green",
+   "line": "Game Color",
+   "code": "72.146",
+   "hex": "#566637"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Kakhi",
+   "line": "Game Color",
+   "code": "72.149",
+   "hex": "#B49F50"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Ochre",
+   "line": "Game Color",
+   "code": "72.150",
+   "hex": "#AE7727"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Orange",
+   "line": "Game Color",
+   "code": "72.152",
+   "hex": "#EA5E0F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Red",
+   "line": "Game Color",
+   "code": "72.141",
+   "hex": "#8D363C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Siena",
+   "line": "Game Color",
+   "code": "72.154",
+   "hex": "#5E483B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Skin Tone",
+   "line": "Game Color",
+   "code": "72.140",
+   "hex": "#AD8468"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Heavy Violet",
+   "line": "Game Color",
+   "code": "72.142",
+   "hex": "#484069"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Hexed Lichen",
+   "line": "Game Color",
+   "code": "72.015",
+   "hex": "#4B2753"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Hot Orange",
+   "line": "Game Color",
+   "code": "72.009",
+   "hex": "#E23922"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Hull Red",
+   "line": "Model Color",
+   "code": "70.985",
+   "hex": "#5C383C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ice Yellow",
+   "line": "Model Color",
+   "code": "70.858",
+   "hex": "#EECF72"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Imperial Blue",
+   "line": "Game Color",
+   "code": "72.020",
+   "hex": "#262A47"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Infantry Blue",
+   "line": "Model Color",
+   "code": "70.752",
+   "hex": "#25212F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Intermediate Blue",
+   "line": "Model Color",
+   "code": "70.903",
+   "hex": "#646D76"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Intermediate Green",
+   "line": "Model Color",
+   "code": "70.891",
+   "hex": "#506544"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Iraqi Sand",
+   "line": "Model Color",
+   "code": "70.819",
+   "hex": "#B49360"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Italian Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.327",
+   "hex": "#4B461C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Italian Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.331",
+   "hex": "#9EB193"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ivory",
+   "line": "Mecha Color",
+   "code": "70.643",
+   "hex": "#F4EFD2"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ivory",
+   "line": "Model Color",
+   "code": "70.918",
+   "hex": "#EBE2D1"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Jade Green",
+   "line": "Game Color",
+   "code": "72.026",
+   "hex": "#007155"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Japanese Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.328",
+   "hex": "#5C5632"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Japanese Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.332",
+   "hex": "#AAA391"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Japanese Uniform WWII",
+   "line": "Model Color",
+   "code": "70.923",
+   "hex": "#9F7F2A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Khaki",
+   "line": "Game Color",
+   "code": "72.061",
+   "hex": "#9A7B4C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Khaki",
+   "line": "Model Color",
+   "code": "70.988",
+   "hex": "#6F5F3B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Khaki Grey",
+   "line": "Model Color",
+   "code": "70.880",
+   "hex": "#7E6338"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Lavender Grey",
+   "line": "Model Color",
+   "code": "70.774",
+   "hex": "#7F6F6F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Leather Belt",
+   "line": "Panzer Aces",
+   "code": "70.312",
+   "hex": "#665249"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Leather Brown",
+   "line": "Model Color",
+   "code": "70.871",
+   "hex": "#594335"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Leather Brown",
+   "line": "Game Color",
+   "code": "72.040",
+   "hex": "#8D5E2A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Lemon Yellow",
+   "line": "Model Color",
+   "code": "70.952",
+   "hex": "#E4D202"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Blue",
+   "line": "Mecha Color",
+   "code": "69.016",
+   "hex": "#6B8DBB"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Brown",
+   "line": "Model Color",
+   "code": "70.929",
+   "hex": "#A25B31"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Flesh",
+   "line": "Mecha Color",
+   "code": "69.005",
+   "hex": "#F8D8C9"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Flesh",
+   "line": "Model Color",
+   "code": "70.928",
+   "hex": "#F3D4B8"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Green",
+   "line": "Model Color",
+   "code": "70.942",
+   "hex": "#007943"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Green",
+   "line": "Mecha Color",
+   "code": "69.025",
+   "hex": "#C6C9C0"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Green Blue",
+   "line": "Model Color",
+   "code": "70.972",
+   "hex": "#86958E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Grey",
+   "line": "Model Color",
+   "code": "70.990",
+   "hex": "#919294"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Grey",
+   "line": "Mecha Color",
+   "code": "69.036",
+   "hex": "#969DA5"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Grey Wash",
+   "line": "Mecha Color",
+   "code": "69.515",
+   "hex": "#C9C9C7"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Mud",
+   "line": "Panzer Aces",
+   "code": "70.315",
+   "hex": "#ACA37A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Mud",
+   "line": "Model Color",
+   "code": "70.760",
+   "hex": "#7C745D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Orange",
+   "line": "Model Color",
+   "code": "70.911",
+   "hex": "#EE7228"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Rubber",
+   "line": "Panzer Aces",
+   "code": "70.305",
+   "hex": "#838381"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Rust",
+   "line": "Panzer Aces",
+   "code": "70.301",
+   "hex": "#87431E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Rust Wash",
+   "line": "Mecha Color",
+   "code": "69.505",
+   "hex": "#EB7919"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Sea Grey",
+   "line": "Model Color",
+   "code": "70.973",
+   "hex": "#A1B1B1"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Turquoise",
+   "line": "Model Color",
+   "code": "70.840",
+   "hex": "#006989"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Violet",
+   "line": "Model Color",
+   "code": "70.750",
+   "hex": "#A893BC"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Light Yellow",
+   "line": "Model Color",
+   "code": "70.949",
+   "hex": "#F8D347"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Lime Green",
+   "line": "Model Color",
+   "code": "70.827",
+   "hex": "#7F9435"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Livery Green",
+   "line": "Game Color",
+   "code": "72.033",
+   "hex": "#9DC451"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "London Grey",
+   "line": "Model Color",
+   "code": "70.836",
+   "hex": "#696363"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Luftwaffe Green",
+   "line": "Model Color",
+   "code": "70.823",
+   "hex": "#393F25"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Luftwaffe Uniform WWII",
+   "line": "Model Color",
+   "code": "70.816",
+   "hex": "#44404E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Lustful Purple",
+   "line": "Game Color",
+   "code": "72.114",
+   "hex": "#B78BBC"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Magenta",
+   "line": "Mecha Color",
+   "code": "69.010",
+   "hex": "#C11126"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Magenta",
+   "line": "Model Color",
+   "code": "70.945",
+   "hex": "#903153"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Magenta",
+   "line": "Game Color",
+   "code": "72.083",
+   "hex": "#A62355"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Magenta Fluorescent",
+   "line": "Model Color",
+   "code": "70.735",
+   "hex": "#E6418D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Magenta Fluorescent",
+   "line": "Mecha Color",
+   "code": "69.056",
+   "hex": "#E7418D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Magic Blue",
+   "line": "Game Color",
+   "code": "72.021",
+   "hex": "#0069AA"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Mahogany Brown",
+   "line": "Model Color",
+   "code": "70.846",
+   "hex": "#79504A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Mahogany Ink",
+   "line": "Model Color",
+   "code": "70.828",
+   "hex": "#674641"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Mecha Gloss Varnish",
+   "line": "Mecha Color",
+   "code": "69.701",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Mecha Matt Varnish",
+   "line": "Mecha Color",
+   "code": "69.702",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Mecha Satin Varnish",
+   "line": "Mecha Color",
+   "code": "69.703",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Blue",
+   "line": "Model Color",
+   "code": "70.963",
+   "hex": "#16416C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Brown",
+   "line": "Model Color",
+   "code": "70.826",
+   "hex": "#5B483A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Fleshtone",
+   "line": "Model Color",
+   "code": "70.860",
+   "hex": "#B07940"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Grey",
+   "line": "Mecha Color",
+   "code": "69.038",
+   "hex": "#828385"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Grey",
+   "line": "Model Color",
+   "code": "70.987",
+   "hex": "#867259"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Grey Blue",
+   "line": "Model Color",
+   "code": "70.772",
+   "hex": "#779D92"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Olive",
+   "line": "Model Color",
+   "code": "70.850",
+   "hex": "#414E32"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Medium Sea Grey",
+   "line": "Model Color",
+   "code": "70.870",
+   "hex": "#7D7B7C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Middle Stone",
+   "line": "Model Color",
+   "code": "70.882",
+   "hex": "#937F42"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Midnight Purple",
+   "line": "Game Color",
+   "code": "72.116",
+   "hex": "#2D1E33"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Military Green",
+   "line": "Model Color",
+   "code": "70.975",
+   "hex": "#434434"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Military Yellow",
+   "line": "Model Color",
+   "code": "70.764",
+   "hex": "#937626"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Moon Yellow",
+   "line": "Game Color",
+   "code": "72.005",
+   "hex": "#EEB800"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Mustard Brown",
+   "line": "Model Color",
+   "code": "70.769",
+   "hex": "#9D714A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Mutation Green",
+   "line": "Game Color",
+   "code": "72.105",
+   "hex": "#4C7650"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Natural Wood Grain",
+   "line": "Model Color",
+   "code": "70.834",
+   "hex": "#EAA432"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Neutral Grey",
+   "line": "Game Color",
+   "code": "72.050",
+   "hex": "#6F6D61"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Neutral Grey",
+   "line": "Model Color",
+   "code": "70.992",
+   "hex": "#61615F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "New Wood",
+   "line": "Model Color",
+   "code": "70.770",
+   "hex": "#8A633C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "New Wood",
+   "line": "Panzer Aces",
+   "code": "70.311",
+   "hex": "#896545"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Night Blue",
+   "line": "Game Color",
+   "code": "72.019",
+   "hex": "#202430"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Nocturnal Red",
+   "line": "Game Color",
+   "code": "72.111",
+   "hex": "#551C22"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ochre Brown",
+   "line": "Model Color",
+   "code": "70.856",
+   "hex": "#AA793E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Off-White",
+   "line": "Game Color",
+   "code": "72.101",
+   "hex": "#FEF3DD"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Off-White",
+   "line": "Mecha Color",
+   "code": "69.003",
+   "hex": "#EBEBE3"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Off-White",
+   "line": "Model Color",
+   "code": "70.820",
+   "hex": "#F5ECE7"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Oil Stains (Gloss)",
+   "line": "Mecha Color",
+   "code": "69.813",
+   "hex": "#73531A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Oiled Earth Wash",
+   "line": "Mecha Color",
+   "code": "69.521",
+   "hex": "#6E5C52"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Old Rose",
+   "line": "Model Color",
+   "code": "70.944",
+   "hex": "#BC6D70"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Old Wood",
+   "line": "Panzer Aces",
+   "code": "70.310",
+   "hex": "#AD9C70"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Olive Brown",
+   "line": "Model Color",
+   "code": "70.889",
+   "hex": "#3F3126"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Olive Green",
+   "line": "Mecha Color",
+   "code": "69.028",
+   "hex": "#5F6E45"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Olive Green",
+   "line": "Model Color",
+   "code": "70.967",
+   "hex": "#526138"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Olive Grey",
+   "line": "Model Color",
+   "code": "70.888",
+   "hex": "#40422D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Orange",
+   "line": "Mecha Color",
+   "code": "69.007",
+   "hex": "#E9602C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Orange Brown",
+   "line": "Model Color",
+   "code": "70.981",
+   "hex": "#AD623A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Orange Fire",
+   "line": "Game Color",
+   "code": "72.008",
+   "hex": "#EB5B1E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Orange Fluorescent",
+   "line": "Mecha Color",
+   "code": "69.055",
+   "hex": "#E86016"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Orange Fluorescent",
+   "line": "Model Color",
+   "code": "70.733",
+   "hex": "#E86016"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Orange Ochre",
+   "line": "Model Color",
+   "code": "70.824",
+   "hex": "#AC8035"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Orange Red",
+   "line": "Model Color",
+   "code": "70.910",
+   "hex": "#DC4319"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Oxford Blue",
+   "line": "Model Color",
+   "code": "70.807",
+   "hex": "#3E3A53"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pale Blue",
+   "line": "Model Color",
+   "code": "70.906",
+   "hex": "#90A3A9"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pale Brown",
+   "line": "Model Color",
+   "code": "70.825",
+   "hex": "#9F8375"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pale Flesh",
+   "line": "Game Color",
+   "code": "72.003",
+   "hex": "#CBA37F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pale Grey Blue",
+   "line": "Model Color",
+   "code": "70.907",
+   "hex": "#A7B6B3"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pale Sand",
+   "line": "Model Color",
+   "code": "70.837",
+   "hex": "#E3C28F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pale Yellow",
+   "line": "Game Color",
+   "code": "72.097",
+   "hex": "#EBCE7E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Parasite Brown",
+   "line": "Game Color",
+   "code": "72.042",
+   "hex": "#A35C1E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Park Green Flat",
+   "line": "Model Color",
+   "code": "70.969",
+   "hex": "#21624A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pastel Blue",
+   "line": "Model Color",
+   "code": "70.901",
+   "hex": "#607A93"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pastel Green",
+   "line": "Model Color",
+   "code": "70.885",
+   "hex": "#939870"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Periscopes",
+   "line": "Panzer Aces",
+   "code": "70.309",
+   "hex": "#3B4D5B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Petrol Spills (Gloss)",
+   "line": "Mecha Color",
+   "code": "69.817",
+   "hex": "#141C1F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Phantom Grey",
+   "line": "Mecha Color",
+   "code": "69.040",
+   "hex": "#535762"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pink",
+   "line": "Model Color",
+   "code": "70.958",
+   "hex": "#B04F7C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pink",
+   "line": "Mecha Color",
+   "code": "69.006",
+   "hex": "#D08474"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Plague Brown",
+   "line": "Game Color",
+   "code": "72.039",
+   "hex": "#AB7131"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Prussian Blue",
+   "line": "Model Color",
+   "code": "70.965",
+   "hex": "#3C405D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pure Black",
+   "line": "Mecha Color",
+   "code": "69.042",
+   "hex": "#010101"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Pure White",
+   "line": "Mecha Color",
+   "code": "69.001",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Purple",
+   "line": "Model Color",
+   "code": "70.959",
+   "hex": "#533152"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Purple",
+   "line": "Mecha Color",
+   "code": "69.012",
+   "hex": "#AD8DBC"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Red",
+   "line": "Game Color",
+   "code": "72.086",
+   "hex": "#CD1316"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Red",
+   "line": "Model Color",
+   "code": "70.926",
+   "hex": "#792825"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Red",
+   "line": "Mecha Color",
+   "code": "69.008",
+   "hex": "#BC4040"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Red Leather",
+   "line": "Model Color",
+   "code": "70.818",
+   "hex": "#95543E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Refractive Green",
+   "line": "Model Color",
+   "code": "70.890",
+   "hex": "#474A35"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Rosy Flesh",
+   "line": "Game Color",
+   "code": "72.100",
+   "hex": "#E58A6B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Rotten White",
+   "line": "Game Color",
+   "code": "72.130",
+   "hex": "#F0EEEF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Royal Blue",
+   "line": "Model Color",
+   "code": "70.809",
+   "hex": "#1A427D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Royal Purple",
+   "line": "Model Color",
+   "code": "70.810",
+   "hex": "#4D2740"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Royal Purple",
+   "line": "Game Color",
+   "code": "72.016",
+   "hex": "#302337"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Russian Tank Crew Highlights I",
+   "line": "Panzer Aces",
+   "code": "70.329",
+   "hex": "#9BABAA"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Russian Tank Crew Highlights II",
+   "line": "Panzer Aces",
+   "code": "70.330",
+   "hex": "#717538"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Russian Tank Crew I",
+   "line": "Panzer Aces",
+   "code": "70.325",
+   "hex": "#4C5D67"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Russian Tank Crew II",
+   "line": "Panzer Aces",
+   "code": "70.326",
+   "hex": "#6A624F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Russian Uniform WWII",
+   "line": "Model Color",
+   "code": "70.924",
+   "hex": "#585336"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Rust",
+   "line": "Game Color",
+   "code": "72.131",
+   "hex": "#E45314"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Rust Texture (Matt)",
+   "line": "Mecha Color",
+   "code": "69.821",
+   "hex": "#69322B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Saddle Brown",
+   "line": "Model Color",
+   "code": "70.940",
+   "hex": "#8C645C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Salmon Rose",
+   "line": "Model Color",
+   "code": "70.835",
+   "hex": "#E28F7F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sand",
+   "line": "Mecha Color",
+   "code": "70.644",
+   "hex": "#DAC495"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sand Yellow",
+   "line": "Mecha Color",
+   "code": "69.033",
+   "hex": "#E4B86F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sand Yellow",
+   "line": "Model Color",
+   "code": "70.916",
+   "hex": "#EABF56"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Scarlet",
+   "line": "Model Color",
+   "code": "70.817",
+   "hex": "#C23D2E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Scarlet Blood",
+   "line": "Game Color",
+   "code": "72.106",
+   "hex": "#C22222"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Scarlet Red",
+   "line": "Game Color",
+   "code": "72.012",
+   "hex": "#761E1D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Scorpy Green",
+   "line": "Game Color",
+   "code": "72.032",
+   "hex": "#4F8436"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Scrofulous Brown",
+   "line": "Game Color",
+   "code": "72.038",
+   "hex": "#A7691C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Scurvy Green",
+   "line": "Game Color",
+   "code": "72.027",
+   "hex": "#1F4D43"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sepia",
+   "line": "Game Color",
+   "code": "72.091",
+   "hex": "#563D27"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sick Green",
+   "line": "Game Color",
+   "code": "72.029",
+   "hex": "#406037"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Silver Grey",
+   "line": "Model Color",
+   "code": "70.883",
+   "hex": "#D8CDC9"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Skin",
+   "line": "Game Color",
+   "code": "72.093",
+   "hex": "#5C2D27"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Skin Tone",
+   "line": "Game Color",
+   "code": "72.099",
+   "hex": "#E5AB85"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sky Blue",
+   "line": "Mecha Color",
+   "code": "69.017",
+   "hex": "#7ACAEB"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sky Blue",
+   "line": "Model Color",
+   "code": "70.961",
+   "hex": "#74B8CF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sky Grey",
+   "line": "Model Color",
+   "code": "70.989",
+   "hex": "#AAABAD"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Smoke Ink",
+   "line": "Model Color",
+   "code": "70.939",
+   "hex": "#5C4847"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Smokey Ink",
+   "line": "Game Color",
+   "code": "72.068",
+   "hex": "#493632"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sombre Grey",
+   "line": "Game Color",
+   "code": "72.048",
+   "hex": "#535D69"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Splinter Blotches I",
+   "line": "Panzer Aces",
+   "code": "70.346",
+   "hex": "#01633C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Splinter Blotches II",
+   "line": "Panzer Aces",
+   "code": "70.347",
+   "hex": "#3C2B24"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Splinter Camouflage Base",
+   "line": "Panzer Aces",
+   "code": "70.345",
+   "hex": "#9D9E98"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Splinter Green",
+   "line": "Model Color",
+   "code": "70.756",
+   "hex": "#456341"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Splinter Strips",
+   "line": "Panzer Aces",
+   "code": "70.348",
+   "hex": "#4F684B"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Squid Pink",
+   "line": "Game Color",
+   "code": "72.013",
+   "hex": "#C778A5"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Steel Grey",
+   "line": "Game Color",
+   "code": "72.102",
+   "hex": "#7B92A2"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Stencil",
+   "line": "Panzer Aces",
+   "code": "70.313",
+   "hex": "#E0E0D8"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Stone Grey",
+   "line": "Model Color",
+   "code": "70.884",
+   "hex": "#8C7C63"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Stone Grey",
+   "line": "Mecha Color",
+   "code": "69.024",
+   "hex": "#A1B1B1"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Stonewall Grey",
+   "line": "Game Color",
+   "code": "72.049",
+   "hex": "#9C9384"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Stormy Blue",
+   "line": "Game Color",
+   "code": "72.018",
+   "hex": "#413F57"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Succubus Skin",
+   "line": "Game Color",
+   "code": "72.108",
+   "hex": "#933D46"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sun Yellow",
+   "line": "Game Color",
+   "code": "72.006",
+   "hex": "#F6A300"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sunny Skin Tone",
+   "line": "Model Color",
+   "code": "70.845",
+   "hex": "#ED9646"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sunrise Blue",
+   "line": "Game Color",
+   "code": "72.118",
+   "hex": "#73C9EC"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sunset Orange",
+   "line": "Game Color",
+   "code": "72.110",
+   "hex": "#F4973A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sunset Red",
+   "line": "Model Color",
+   "code": "70.802",
+   "hex": "#C02B49"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Sz Red",
+   "line": "Mecha Color",
+   "code": "69.009",
+   "hex": "#B33737"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Tan",
+   "line": "Game Color",
+   "code": "72.066",
+   "hex": "#95604E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Tan Earth",
+   "line": "Model Color",
+   "code": "70.874",
+   "hex": "#997457"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Tan Glaze",
+   "line": "Model Color",
+   "code": "70.831",
+   "hex": "#D59335"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Tan Yellow",
+   "line": "Model Color",
+   "code": "70.912",
+   "hex": "#C19B6E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Terracotta",
+   "line": "Game Color",
+   "code": "72.065",
+   "hex": "#693E38"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Tinny Tin",
+   "line": "Game Color",
+   "code": "72.060",
+   "hex": "#D5C7C6"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Titan Blue",
+   "line": "Mecha Color",
+   "code": "69.013",
+   "hex": "#4D4D6F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Titan Dark Blue",
+   "line": "Mecha Color",
+   "code": "69.022",
+   "hex": "#41454E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Toxic Yellow",
+   "line": "Game Color",
+   "code": "72.109",
+   "hex": "#E8D457"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Track Primer",
+   "line": "Panzer Aces",
+   "code": "70.304",
+   "hex": "#5B5652"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Transparent Blue",
+   "line": "Model Color",
+   "code": "70.938",
+   "hex": "#323D5D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Transparent Green",
+   "line": "Model Color",
+   "code": "70.936",
+   "hex": "#007943"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Transparent Orange",
+   "line": "Model Color",
+   "code": "70.935",
+   "hex": "#EA651A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Transparent Red",
+   "line": "Model Color",
+   "code": "70.934",
+   "hex": "#B62336"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Transparent Yellow",
+   "line": "Model Color",
+   "code": "70.937",
+   "hex": "#F7A501"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Turquoise",
+   "line": "Model Color",
+   "code": "70.966",
+   "hex": "#0C425A"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Turquoise",
+   "line": "Mecha Color",
+   "code": "69.023",
+   "hex": "#009B9F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Turquoise",
+   "line": "Game Color",
+   "code": "72.024",
+   "hex": "#016160"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "US Army Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.318",
+   "hex": "#79684E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "US Army Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.322",
+   "hex": "#A99A85"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "US Dark Green",
+   "line": "Model Color",
+   "code": "70.893",
+   "hex": "#494B36"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "US Field Drab",
+   "line": "Model Color",
+   "code": "70.873",
+   "hex": "#826545"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "US Olive Drab",
+   "line": "Model Color",
+   "code": "70.887",
+   "hex": "#59513C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "USMC Tank Crew",
+   "line": "Panzer Aces",
+   "code": "70.319",
+   "hex": "#1D573E"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "USMC Tank Crew Highlights",
+   "line": "Panzer Aces",
+   "code": "70.323",
+   "hex": "#A4B2A5"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ultramarine",
+   "line": "Model Color",
+   "code": "70.839",
+   "hex": "#2D559D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Ultramarine Blue",
+   "line": "Game Color",
+   "code": "72.022",
+   "hex": "#383967"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Uniform Green",
+   "line": "Model Color",
+   "code": "70.922",
+   "hex": "#4B5230"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Verdigris",
+   "line": "Game Color",
+   "code": "72.135",
+   "hex": "#91CBCC"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Verdigris",
+   "line": "Game Color",
+   "code": "72.096",
+   "hex": "#86C7A9"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Verdigris Glaze",
+   "line": "Model Color",
+   "code": "70.832",
+   "hex": "#99D0CA"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Vermilion",
+   "line": "Model Color",
+   "code": "70.909",
+   "hex": "#C42A28"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Violet",
+   "line": "Model Color",
+   "code": "70.960",
+   "hex": "#3C2C49"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Violet",
+   "line": "Game Color",
+   "code": "72.087",
+   "hex": "#6E3D74"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Violet Grey",
+   "line": "Model Color",
+   "code": "70.773",
+   "hex": "#5A5957"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Violet Red",
+   "line": "Model Color",
+   "code": "70.812",
+   "hex": "#64353F"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Violeta Wash",
+   "line": "Game Color",
+   "code": "73.209",
+   "hex": "#886CA7"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Vomit",
+   "line": "Game Color",
+   "code": "72.134",
+   "hex": "#847C33"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Warlord Purple",
+   "line": "Game Color",
+   "code": "72.014",
+   "hex": "#862351"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Warm Grey",
+   "line": "Game Color",
+   "code": "72.148",
+   "hex": "#B29E9D"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "White",
+   "line": "Model Color",
+   "code": "70.951",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "White",
+   "line": "Mecha Color",
+   "code": "70.640",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "White",
+   "line": "Game Color",
+   "code": "72.082",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "White Glaze",
+   "line": "Model Color",
+   "code": "70.853",
+   "hex": "#F4F4F6"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "White Grey",
+   "line": "Mecha Color",
+   "code": "69.002",
+   "hex": "#F0EBE5"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "White Grey",
+   "line": "Model Color",
+   "code": "70.993",
+   "hex": "#E3E2E0"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Wolf Grey",
+   "line": "Game Color",
+   "code": "72.047",
+   "hex": "#C3D1D1"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow",
+   "line": "Mecha Color",
+   "code": "69.004",
+   "hex": "#E9A401"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow",
+   "line": "Game Color",
+   "code": "72.085",
+   "hex": "#EBA90C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Fluorescent",
+   "line": "Model Color",
+   "code": "70.730",
+   "hex": "#EFE641"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Fluorescent",
+   "line": "Mecha Color",
+   "code": "69.054",
+   "hex": "#EFE641"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Green",
+   "line": "Model Color",
+   "code": "70.954",
+   "hex": "#DEDE26"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Ochre",
+   "line": "Model Color",
+   "code": "70.913",
+   "hex": "#DEAA47"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Ochre",
+   "line": "Mecha Color",
+   "code": "69.032",
+   "hex": "#EAA432"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Olive",
+   "line": "Game Color",
+   "code": "72.064",
+   "hex": "#1E4F39"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Olive",
+   "line": "Model Color",
+   "code": "70.892",
+   "hex": "#383B32"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellow Wash",
+   "line": "Game Color",
+   "code": "73.208",
+   "hex": "#E9E85C"
+  },
+  {
+   "brand": "Vallejo",
+   "name": "Yellowish Rust",
+   "line": "Panzer Aces",
+   "code": "70.303",
+   "hex": "#BE8B5E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Abomination Gore",
+   "line": "Warpaints",
+   "code": "WP1401",
+   "hex": "#A32F26"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Abyssal Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#00506C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Aegis Aqua",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#32B3D5"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Afterglow",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#E4EA8D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Agate Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D7877B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Alien Purple",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#6154A3"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Alien Purple",
+   "line": "Warpaints",
+   "code": "WP1128",
+   "hex": "#462D59"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Alpha Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#667DC0"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Amber Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#C4A083"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Amulet Aqua",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#68C5B6"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ancient Stone",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D0C3A3"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Angel Green",
+   "line": "Warpaints",
+   "code": "WP1112",
+   "hex": "#0F3515"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Angel Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#173E31"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Angelic Red",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D42C39"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Aqua Alchemy",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#24BBA6"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Aquamarine",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#56C4CD"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Arctic Gem",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#1995D4"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Arid Earth",
+   "line": "Warpaints",
+   "code": "WP1402",
+   "hex": "#FDEDC7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Army Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#5D7554"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Army Green",
+   "line": "Warpaints",
+   "code": "WP1110",
+   "hex": "#747260"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ash Grey",
+   "line": "Warpaints",
+   "code": "WP1117",
+   "hex": "#95959F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ash Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#84878F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Augur Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#ACBCE2"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Autumn Sage",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#75AD98"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Babe Blonde",
+   "line": "Warpaints",
+   "code": "WP1403",
+   "hex": "#FBDC04"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Banshee Brown",
+   "line": "Warpaints",
+   "code": "WP1404",
+   "hex": "#BFA59B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Barbarian Flesh",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F69B7F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Barbarian Flesh",
+   "line": "Warpaints",
+   "code": "WP1126",
+   "hex": "#E38C7F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Baron Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#7C95CC"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Barren Dune",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#DEBB72"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Basilisk Brown",
+   "line": "Warpaints",
+   "code": "WP1405",
+   "hex": "#CF8100"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Basilisk Red",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#6C2539"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Blood Chalice",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#DB4B50"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Boney Spikes",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#E6D4C1"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Bootstrap Brown",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#5D4D4D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Brainmatter Beige",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#DEDBD3"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Brainmatter Beige",
+   "line": "Warpaints",
+   "code": "WP1405",
+   "hex": "#F1F2E2"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Brigade Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D0D0D2"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Brigadine Brown",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#443A40"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Bright Sapphire",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#84CEF0"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Buffed Hide",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#B3756A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Burning Ore",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F2653E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Burnt Turf",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#BE9859"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Camouflage Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#6E8358"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Carnelian Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#5D3E46"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Castle Grey",
+   "line": "Warpaints",
+   "code": "WP1407",
+   "hex": "#8D887F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Centaur Skin",
+   "line": "Warpaints",
+   "code": "WP1408",
+   "hex": "#E3B1A5"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Chaotic Red",
+   "line": "Warpaints",
+   "code": "WP1142",
+   "hex": "#6F1D06"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Combat Fatigues",
+   "line": "Warpaints",
+   "code": "WP1409",
+   "hex": "#868E59"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Command Khaki",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#B49488"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Commando Green",
+   "line": "Warpaints",
+   "code": "WP1410",
+   "hex": "#847F37"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Company Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#BCBEC2"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Corpse Pale",
+   "line": "Warpaints",
+   "code": "WP1411",
+   "hex": "#EFD0AF"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Crusted Sore",
+   "line": "Warpaints",
+   "code": "WP1412",
+   "hex": "#843046"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Crypt Wraith",
+   "line": "Warpaints",
+   "code": "WP1413",
+   "hex": "#5D5F4D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Crystal Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#0273BC"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Crystal Blue",
+   "line": "Warpaints",
+   "code": "WP1114",
+   "hex": "#2579BB"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Cultist Purple",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#6962AB"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Cultist Robe",
+   "line": "Warpaints",
+   "code": "WP1414",
+   "hex": "#787164"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Daemonic Yellow",
+   "line": "Warpaints",
+   "code": "WP1107",
+   "hex": "#F8BF3E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Daemonic Yellow",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FECE2A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dark Emerald",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#3B4A25"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dark Sky",
+   "line": "Warpaints",
+   "code": "WP1415",
+   "hex": "#314F5E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dark Stone",
+   "line": "Warpaints",
+   "code": "WP1425",
+   "hex": "#49383C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Deep Azure",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#006B79"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Deep Blue",
+   "line": "Warpaints",
+   "code": "WP1116",
+   "hex": "#0E4E76"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Deep Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#4B5164"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Deep Ocean Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#1B3044"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Demigod Flames",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D17B41"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Desert Yellow",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#856D45"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Desert Yellow",
+   "line": "Warpaints",
+   "code": "WP1121",
+   "hex": "#D7955A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Diabolic Plum",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#562D74"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dirt Spatter",
+   "line": "Warpaints",
+   "code": "WP1416",
+   "hex": "#603920"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Disgusting Slime",
+   "line": "Warpaints",
+   "code": "WP1477",
+   "hex": "#CBB503"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Diviner Light",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D59FC5"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Doomfire Drab",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F9D9E6"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dorado Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#EEC79E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dragon Red",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#BF283B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dragon Red",
+   "line": "Warpaints",
+   "code": "WP1105",
+   "hex": "#B91130"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Drake Tooth",
+   "line": "Warpaints",
+   "code": "WP1417",
+   "hex": "#D5D2BD"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dry Rust",
+   "line": "Warpaints",
+   "code": "WP1479",
+   "hex": "#E74F35"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dryad Brown",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#613630"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dungeon Grey",
+   "line": "Warpaints",
+   "code": "WP1418",
+   "hex": "#676B70"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Dusty Skull",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#8B7C68"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Elder Flower",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#A8577B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Electric Blue",
+   "line": "Warpaints",
+   "code": "WP1113",
+   "hex": "#5288B8"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Electric Lime",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#BDD532"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Elemental Bolt",
+   "line": "Warpaints",
+   "code": "WP1419",
+   "hex": "#158E76"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Elf Green",
+   "line": "Warpaints",
+   "code": "WP1420",
+   "hex": "#4B5212"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Elven Flesh",
+   "line": "Warpaints",
+   "code": "WP1421",
+   "hex": "#F9BE94"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Emerald Forest",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#5BBB4D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Enchanted Pink",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#B66CAE"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Eternal Hunt",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#279A4C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Evergreen Fog",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#396360"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ferocious Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#75C377"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Field Grey",
+   "line": "Warpaints",
+   "code": "WP1481",
+   "hex": "#7D807B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Fiendish Yellow",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#EC9A44"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Figgy Pink",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#E3AFC9"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Filthy Cape",
+   "line": "Warpaints",
+   "code": "WP1424",
+   "hex": "#7D785A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Fire Lizard",
+   "line": "Warpaints",
+   "code": "WP1426",
+   "hex": "#F07000"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Flickering Flame",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F58B3D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Fog Grey",
+   "line": "Warpaints",
+   "code": "WP1427",
+   "hex": "#7A97B1"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Forbidden Fruit",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#CD88A9"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Forest Faun",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#A1C7AF"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Frost Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#9ABEDE"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Fur Brown",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#774544"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Fur Brown",
+   "line": "Warpaints",
+   "code": "WP1122",
+   "hex": "#A13A0F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Gargoyle Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#A8A292"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Gemstone Red",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#821D23"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Glistening Blood",
+   "line": "Warpaints",
+   "code": "WP1476",
+   "hex": "#B3082D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Glittering Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#2E794A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Gloss Varnish",
+   "line": "Warpaints",
+   "code": "WP1473",
+   "hex": "#F7F7F7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Glowing Inferno",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F79D42"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Goblin Green",
+   "line": "Warpaints",
+   "code": "WP1109",
+   "hex": "#338E46"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Gorgon Hide",
+   "line": "Warpaints",
+   "code": "WP1428",
+   "hex": "#CFD7E7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Gothic Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#2E3E79"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Great Hall Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#BBB4A6"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Greenskin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#1F7843"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Greenskin",
+   "line": "Warpaints",
+   "code": "WP1111",
+   "hex": "#04662B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Grey Castle",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#929286"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Griffon Blue",
+   "line": "Warpaints",
+   "code": "WP1429",
+   "hex": "#20477A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Grimoire Purple",
+   "line": "Warpaints",
+   "code": "WP1444",
+   "hex": "#724860"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Grotesque Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#B3C29D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Guardian Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#226248"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Hardened Carapace",
+   "line": "Warpaints",
+   "code": "WP1430",
+   "hex": "#44453B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Hemp Rope",
+   "line": "Warpaints",
+   "code": "WP1431",
+   "hex": "#977C3A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Hexed Violet",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#8D81BE"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Hydra Turqoise",
+   "line": "Warpaints",
+   "code": "WP1141",
+   "hex": "#1E939C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Hydra Turquoise",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#149398"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ice Storm",
+   "line": "Warpaints",
+   "code": "WP1432",
+   "hex": "#3BA0CB"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ice Yellow",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FFEDAD"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Imperial Navy",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#063565"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Impish Rouge",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D957A0"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Inner Light",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FDCB5F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Jasper Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#BA7372"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Jungle Green",
+   "line": "Warpaints",
+   "code": "WP1433",
+   "hex": "#8EA901"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Kobold Skin",
+   "line": "Warpaints",
+   "code": "WP1434",
+   "hex": "#D89D8F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Kraken Lavender",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D5CAE5"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Kraken Skin",
+   "line": "Warpaints",
+   "code": "WP1435",
+   "hex": "#71BF87"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Lava Orange",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F5792C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Lava Orange",
+   "line": "Warpaints",
+   "code": "WP1106",
+   "hex": "#E24606"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Leafy Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#76C045"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Leather Brown",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#7C5B54"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Leather Brown",
+   "line": "Warpaints",
+   "code": "WP1123",
+   "hex": "#7C4F10"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Legendary Red",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#EF4B3E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Leopard Stone Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#E7B4B1"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Magecast Magenta",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#704099"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Marine Mist",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#94D6D7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mars Red",
+   "line": "Warpaints",
+   "code": "WP1436",
+   "hex": "#D33830"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Matt Black",
+   "line": "Warpaints",
+   "code": "WP1101",
+   "hex": "#000000"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Matt Black",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#000000"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Matt White",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Matt White",
+   "line": "Warpaints",
+   "code": "WP1102",
+   "hex": "#FFFFFF"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Medieval Forest",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#437C6D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mid Brown",
+   "line": "Warpaints",
+   "code": "WP1469",
+   "hex": "#925A11"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mithril",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#9E9FA3"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mocca Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#81655A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Moldy Wine",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#7D3451"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Molten Lava",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F05A3E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Monster Brown",
+   "line": "Warpaints",
+   "code": "WP1120",
+   "hex": "#9D6A5F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Moon Dust",
+   "line": "Warpaints",
+   "code": "WP1438",
+   "hex": "#F0D45F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Moonstone Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#C57B74"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mossy Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#B1DCC0"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mouldy Clothes",
+   "line": "Warpaints",
+   "code": "WP1439",
+   "hex": "#3A7529"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mulled Berry",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#623348"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mummy Robes",
+   "line": "Warpaints",
+   "code": "WP1440",
+   "hex": "#EFDED6"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mutant Hue",
+   "line": "Warpaints",
+   "code": "WP1441",
+   "hex": "#AC8A8D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Mythical Orange",
+   "line": "Warpaints",
+   "code": "WP1442",
+   "hex": "#E22E0D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Necromancer Cloak",
+   "line": "Warpaints",
+   "code": "WP1443",
+   "hex": "#413C47"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Necrotic Flesh",
+   "line": "Warpaints",
+   "code": "WP1108",
+   "hex": "#B6A789"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Necrotic Flesh",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#9AA984"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Neptune Glow",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#75CED4"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Night Sky",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#304358"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Oak Brown",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#39262A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Oak Brown",
+   "line": "Warpaints",
+   "code": "WP1124",
+   "hex": "#48240A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Obsidian Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#4A4046"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Olive Drab",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#7A905F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Onyx Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#664A4D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Oozing Purple",
+   "line": "Warpaints",
+   "code": "WP1445",
+   "hex": "#B29DB7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Opal Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FFD2C8"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Orc Blood",
+   "line": "Warpaints",
+   "code": "WP1422",
+   "hex": "#904B7A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pale Sand",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#EFEAD3"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Paratrooper Tan",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#9A776C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Patagon Pine",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#63917F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pearl Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FFE3D8"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Phalanx Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#048BAE"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pharaoh Guard",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#0C7C61"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Phoenix Flames",
+   "line": "Warpaints",
+   "code": "WP1446",
+   "hex": "#F7A103"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pink Potion",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F4B9D4"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pixie Pink",
+   "line": "Warpaints",
+   "code": "WP1447",
+   "hex": "#D67B83"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pixie Pink",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#D96FAE"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Poisonous Cloud",
+   "line": "Warpaints",
+   "code": "WP1448",
+   "hex": "#CFDA2F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Prairie Ochre",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#696242"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pure Red",
+   "line": "Warpaints",
+   "code": "WP1104",
+   "hex": "#CA1913"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Pure Red",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#CD151C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Quartz Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F0D0B4"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Raging Rose",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#E96663"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Raging Rouge",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F68F82"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Rainforest",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#8BC63E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Regal Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#004F88"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Resplendent Red",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#96272F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Royal Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#0162AF"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Royal Cloak",
+   "line": "Warpaints",
+   "code": "WP1449",
+   "hex": "#1C9095"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ruby Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FBB99D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ruddy Umber",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#985951"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Runic Cobalt",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#7496B4"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Sacred Scarlet",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F1634C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Scaly Hide",
+   "line": "Warpaints",
+   "code": "WP1450",
+   "hex": "#939F8C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Scar Tissue",
+   "line": "Warpaints",
+   "code": "WP1480",
+   "hex": "#CF8C73"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Scarab Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#193C44"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Shieldwall Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#08A1CC"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Skeleton Bone",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#C2B293"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Skeleton Bone",
+   "line": "Warpaints",
+   "code": "WP1125",
+   "hex": "#C2AE9D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Snake Scales",
+   "line": "Warpaints",
+   "code": "WP1453",
+   "hex": "#8EAE11"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Space Dust",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FFE388"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Spaceship Exterior",
+   "line": "Warpaints",
+   "code": "WP1454",
+   "hex": "#D6D6D6"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Spellbound Fuchsia",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#AD4DA0"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Stone Golem",
+   "line": "Warpaints",
+   "code": "WP1455",
+   "hex": "#C3C5BE"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Stratos Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#33658F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Sulfide Ochre",
+   "line": "Warpaints",
+   "code": "WP1456",
+   "hex": "#C78600"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Talisman Teal",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#1FAE91"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Tanned Flesh",
+   "line": "Warpaints",
+   "code": "WP1127",
+   "hex": "#BB6F51"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Temple Gate Teal",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#046154"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Terrestial Titan",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#303149"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Thunderous Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#34577B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Tidal Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#026B93"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Tiger’s Eye Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#904D52"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Tomb King Tan",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#A29278"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Topaz Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#B25A53"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Tourmaline Skin",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#E3988B"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Toxic Boils",
+   "line": "Warpaints",
+   "code": "WP1457",
+   "hex": "#A66E7D"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Toxic Mist",
+   "line": "Warpaints",
+   "code": "WP1437",
+   "hex": "#40BAC0"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Tree Ancient",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#513430"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Triumphant Navy",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#1A2C53"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Troglodyte Blue",
+   "line": "Warpaints",
+   "code": "WP1458",
+   "hex": "#2588B9"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Troll Claws",
+   "line": "Warpaints",
+   "code": "WP1459",
+   "hex": "#CB883E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Tundra Taupe",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#4B4D3E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Turquoise Siren",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#29B3B9"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ultramarine Blue",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#284D8E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Ultramarine Blue",
+   "line": "Warpaints",
+   "code": "WP1115",
+   "hex": "#3B57A5"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Uniform Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#6B707C"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Uniform Grey",
+   "line": "Warpaints",
+   "code": "WP1118",
+   "hex": "#70737F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Urban Buff",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#DBB9AB"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Vampire Red",
+   "line": "Warpaints",
+   "code": "WP1460",
+   "hex": "#98172A"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Venom Wyrm",
+   "line": "Warpaints",
+   "code": "WP1461",
+   "hex": "#6A653E"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Viking Blue",
+   "line": "Warpaints",
+   "code": "WP1462",
+   "hex": "#1C5B98"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Violent Vermillion",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#F37964"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Violet Coven",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#A999C7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Vivid Volt",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#CFDC51"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Voidshield Blue",
+   "line": "Warpaints",
+   "code": "WP1452",
+   "hex": "#5BBCD7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Warlock Magenta",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#834D9F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Warlock Purple",
+   "line": "Warpaints",
+   "code": "WP1451",
+   "hex": "#C34D81"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Warpaints Mixing Medium",
+   "line": "Warpaints",
+   "code": "WP1475",
+   "hex": "#EFEFEF"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Warped Yellow",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#FED548"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wasteland Clay",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#A38755"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wasteland Soil",
+   "line": "Warpaints",
+   "code": "WP1463",
+   "hex": "#844857"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Weird Elixir",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#E092BF"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Werewolf Fur",
+   "line": "Warpaints",
+   "code": "WP1464",
+   "hex": "#796352"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wet Mud",
+   "line": "Warpaints",
+   "code": "WP1478",
+   "hex": "#9E3E35"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wicked Pink",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#CE0886"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wild Green",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#46B758"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wilted Rose",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#ECC5D7"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Witch Brew",
+   "line": "Warpaints",
+   "code": "WP1465",
+   "hex": "#919634"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wizards Orb",
+   "line": "Warpaints",
+   "code": "WP1466",
+   "hex": "#0F7260"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wolf Grey",
+   "line": "Warpaints",
+   "code": "WP1119",
+   "hex": "#5E7F9F"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wolf Grey",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#4F78A3"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Woodland Camo",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#4B6149"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Worn Stone",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#C4BFB1"
+  },
+  {
+   "brand": "Army Painter",
+   "name": "Wyvern Fury",
+   "line": "Warpaints Fanatic",
+   "code": "null",
+   "hex": "#993243"
+  }
+ ]
+}

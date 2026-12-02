@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Palette</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mini Palette</h1>
+    <p class="tagline">Snap your miniature. Get a color scheme that just works.</p>
+  </header>
+
+  <main>
+    <form id="form" class="panel">
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+        <img id="preview" alt="" hidden>
+        <span id="dropText">Click or drop a photo of your miniature</span>
+      </label>
+
+      <fieldset class="moods">
+        <legend>Mood</legend>
+        <label><input type="radio" name="mood" value="natural" checked> Natural</label>
+        <label><input type="radio" name="mood" value="heroic"> Bright heroic</label>
+        <label><input type="radio" name="mood" value="grimdark"> Grimdark</label>
+      </fieldset>
+
+      <label class="notes">
+        Anything you want? <span class="hint">(optional)</span>
+        <input type="text" id="notes" maxlength="200" placeholder="e.g. gold trim, fire theme, blue cloak">
+      </label>
+
+      <button type="submit" id="submit" disabled>Generate color scheme</button>
+      <p id="status" role="status"></p>
+    </form>
+
+    <section id="result" hidden>
+      <div class="panel">
+        <h2>Your scheme</h2>
+        <p id="summary"></p>
+        <p class="harmony"><strong>Harmony:</strong> <span id="harmony"></span></p>
+        <fieldset class="brands" id="brands">
+          <legend>Paints I use</legend>
+          <label><input type="checkbox" value="Citadel" checked> Citadel</label>
+          <label><input type="checkbox" value="Vallejo" checked> Vallejo</label>
+          <label><input type="checkbox" value="Army Painter" checked> Army Painter</label>
+        </fieldset>
+        <p class="hint">Closest real paints, matched by perceived color difference. Screen colors are approximations, so check the pot before buying.</p>
+      </div>
+      <div id="parts" class="parts"></div>
+      <div class="panel">
+        <h2>Tips</h2>
+        <ul id="tips"></ul>
+      </div>
+    </section>
+  </main>
+
+  <template id="partTpl">
+    <article class="part">
+      <h3></h3>
+      <div class="swatches"></div>
+      <p class="why"></p>
+    </article>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
